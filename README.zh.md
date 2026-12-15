@@ -78,8 +78,8 @@ localStorage.setItem('dsh-plugin-zoom:no-geometry-shim', '1');
 
 ## 环境要求
 
-- 支持 bundle 的 DSH profile（`@deepseek-ai/dsh-base` / Web profile）。开发与验证环境：
-  DSH desktop 0.2.1-rc.2。
+- 支持 bundle 的 DSH profile（`@deepseek-ai/dsh-base` / Web profile）。支持 DSH 0.2.0
+  及以上（`engines.dsh: >=0.2.0-0`），已在 DSH desktop 0.3.0-rc.2 上验证。
 - Node.js >= 22 仅运行仓库检查脚本时需要。
 
 ## 安装
@@ -87,7 +87,7 @@ localStorage.setItem('dsh-plugin-zoom:no-geometry-shim', '1');
 通过 DSH 插件管理器从 npm 安装：
 
 ```
-plugin_manager action=install_bundle target=dsh-plugin-zoom@0.1.3
+plugin_manager action=install_bundle target=dsh-plugin-zoom@0.1.4
 ```
 
 或从本地目录安装（目录安装会链接源码，便于开发）：

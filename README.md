@@ -97,7 +97,7 @@ localStorage.setItem('dsh-plugin-zoom:no-geometry-shim', '1');
 ## Requirements
 
 - A DSH profile that supports bundles (`@deepseek-ai/dsh-base` / Web profile).
-  Developed and verified against DSH desktop 0.2.1-rc.2.
+  Supports DSH 0.2.0 and later (`engines.dsh: >=0.2.0-0`), verified against DSH desktop 0.3.0-rc.2.
 - Node.js >= 22 is only needed for the repository check script.
 
 ## Installation
@@ -105,7 +105,7 @@ localStorage.setItem('dsh-plugin-zoom:no-geometry-shim', '1');
 Install from npm through the DSH plugin manager:
 
 ```
-plugin_manager action=install_bundle target=dsh-plugin-zoom@0.1.3
+plugin_manager action=install_bundle target=dsh-plugin-zoom@0.1.4
 ```
 
 Or install from a local checkout (a directory install links the checkout, which
